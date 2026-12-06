@@ -144,7 +144,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "vague",
+      colorscheme = "poimandres",
     },
   },
 }

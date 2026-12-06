@@ -1,7 +1,8 @@
 export EDITOR=nvim
 
 # eza: use contrasting colors from Ghostty's Vague palette
-export EZA_COLORS="di=1;35:ex=32:ln=33:fi=0:or=1;31"
+# export EZA_COLORS="di=1;35:ex=32:ln=33:fi=0:or=1;31"
+export EZA_COLORS="di=1;34:ex=1;32:ln=36:or=1;31:fi=0"
 # Load plugins
 source ~/.plugins.zsh
 
@@ -29,3 +30,7 @@ autoload -Uz compinit
 
 # Pi
 export PATH="/Users/cristog/.pi/agent/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/cristog/.local/bin:$PATH"

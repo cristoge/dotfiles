@@ -5,7 +5,7 @@ scan_timeout = 100
 
 
 # palette = 'neon'
-palette = 'vague'
+palette = 'poimandres'
 
 format = """\
 $singularity\
@@ -351,31 +351,31 @@ format = '(with [$symbol$version ]($style))'
 # mauve = "#3e8fb0"        # Rose Pine Muted
 
 # # poimandres colors (same palette as Ghostty; keep existing format aliases)
-# [palettes.poimandres]
-# dark_purple = "#1a1e28"
-# neon_pink = "#d0679d"
-# icy_cyan = "#89ddff"
-# pale_pink = "#fcc5e9"
-# punchy_pink = "#d0679d"
-# blue_purple = "#add7ff"
-# blue_slight_purple = "#89ddff"
-# blue_bright_purple = "#add7ff"
-# pale_bluepurple = "#a6accd"
-# med_bpink = "#fcc5e9"
-# intense_bpink = "#5de4c7"
-# intense_rpink = "#d0679d"
-# intense_mauve = "#5de4c7"
-# dimmed_mauve = "#a6accd"
-# grey_rpink = "#1a1e28"
-# mauve = "#add7ff"
-# green = "#5de4c7"
-# red = "#d0679d"
-# yellow = "#fffac2"
-# blue = "#89ddff"
-# purple = "#fcc5e9"
-# cyan = "#add7ff"
-# white = "#ffffff"
-# black = "#1a1e28"
+[palettes.poimandres]
+dark_purple = "#1a1e28"
+neon_pink = "#d0679d"
+icy_cyan = "#89ddff"
+pale_pink = "#fcc5e9"
+punchy_pink = "#d0679d"
+blue_purple = "#add7ff"
+blue_slight_purple = "#89ddff"
+blue_bright_purple = "#add7ff"
+pale_bluepurple = "#a6accd"
+med_bpink = "#fcc5e9"
+intense_bpink = "#5de4c7"
+intense_rpink = "#d0679d"
+intense_mauve = "#5de4c7"
+dimmed_mauve = "#a6accd"
+grey_rpink = "#1a1e28"
+mauve = "#add7ff"
+green = "#5de4c7"
+red = "#d0679d"
+yellow = "#fffac2"
+blue = "#89ddff"
+purple = "#fcc5e9"
+cyan = "#add7ff"
+white = "#ffffff"
+black = "#1a1e28"
 #
 # aura dark colors
 # [palettes.neon]
