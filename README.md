@@ -1,6 +1,8 @@
 # Dotfiles
 
-My terminal-centric development environment: Ghostty, zsh, Neovim, Zed, and a few AI tools. Ghostty, herdr, Starship, and Neovim use Vague; Zed uses Catppuccin Espresso in dark mode. I use this setup every day on a MacBook. My other computer runs Fedora, my Linux distro of choice, so the repository also includes an install script for it.
+I’m trying out [Rex](https://www.superlogical.com/rex) on my MacBook and have set aside my Ghostty and Herdr setup for now. Rex is a native terminal with a built-in multiplexer that keeps sessions running when I close the app. It [became publicly available on December 3, 2026](https://www.superlogical.com/updates/rex-available-to-everyone).
+
+My setup includes zsh, Starship, Neovim, Zed, and a few AI tools. This repository also includes an install script for Fedora.
 
 Each tool's configuration directory is a [GNU Stow](https://www.gnu.org/software/stow/) package, so a single `stow <name>` from `~/dotfiles` links that tool's config into `$HOME`.
 
@@ -16,10 +18,10 @@ Each tool's configuration directory is a [GNU Stow](https://www.gnu.org/software
 | Area | Current choice |
 |------|----------------|
 | Dotfile management | GNU Stow, one package per tool |
-| Terminal | Ghostty with transparency, blur, and custom cursor shaders |
+| Terminal | Trying Rex on macOS |
 | Shell and prompt | zsh with autosuggestions and syntax highlighting, Starship, and zoxide |
 | Runtime versions and CLI tools | mise (Node.js, Python, Go, Terraform, pnpm, uv, AWS CLI) |
-| Multiplexer | herdr with its sidebar hidden at startup |
+| Multiplexer | Built into Rex, with persistent sessions, tabs, and split panes |
 | Editor | Neovim with LazyVim, plus Zed with Vim mode |
 | AI tools | Pi, Codex, and Claude Code |
 | System info | fastfetch with a minimal module list |
@@ -27,7 +29,7 @@ Each tool's configuration directory is a [GNU Stow](https://www.gnu.org/software
 
 ## Ghostty cursor shaders
 
-Ghostty draws an animated trail when the cursor moves. The shaders live in `ghostty/.config/ghostty/shaders/`:
+The included Ghostty config draws an animated trail when the cursor moves. The shaders live in `ghostty/.config/ghostty/shaders/`:
 
 | Shader | Effect |
 |--------|--------|
@@ -58,9 +60,11 @@ cd ~/dotfiles
 **macOS** (requires [Homebrew](https://brew.sh)):
 
 ```bash
-brew install git stow neovim starship zoxide fzf ripgrep fd lazygit eza mise fastfetch luarocks herdr
-brew install --cask ghostty zed font-maple-mono claude-code
+brew install git stow neovim starship zoxide fzf ripgrep fd lazygit eza mise fastfetch luarocks
+brew install --cask zed font-maple-mono claude-code
 ```
+
+To try Rex on macOS, use the [official download](https://www.superlogical.com/rex/download).
 
 **Fedora**:
 
@@ -70,13 +74,15 @@ brew install --cask ghostty zed font-maple-mono claude-code
 
 The script updates the system and installs the base CLI tools, Neovim, mise, lazygit, Ghostty, Starship, and Zed. It enables the `jdxcode/mise`, `dejan/lazygit`, and `scottames/ghostty` COPR repositories. Python tooling is managed through mise rather than pipx.
 
-The Fedora script is not a complete equivalent of the Homebrew commands: zsh, fastfetch, herdr, Maple Mono, and Claude Code must be installed separately if needed.
+On Fedora, install zsh, fastfetch, Maple Mono, and Claude Code separately if needed.
 
 ### 3. Link the configs
 
 ```bash
-stow zsh nvim ghostty starship herdr zed mise
+stow zsh nvim starship zed mise
 ```
+
+To use the included Ghostty config on Fedora, run `stow ghostty` to link the config, themes, and shaders.
 
 Stow only the packages you need. It refuses to overwrite existing files, so back up or remove any previous config first.
 
@@ -147,7 +153,6 @@ The [`.gitignore`](.gitignore) excludes local runtime files from the Stow packag
 
 | Tool | Ignored files |
 |------|---------------|
-| herdr | Plugin lock, logs, current session, and session snapshots |
 | Zed | The local `prompts/` database directory |
 | Pi | Authentication, model-store state, sessions, installed binaries and packages, and generated Gentle AI and ACP state |
 
