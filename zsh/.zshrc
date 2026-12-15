@@ -14,6 +14,7 @@ source ~/.functions.zsh
 
 # Prompt, starship, zoxide, mise
 eval "$(starship init zsh)"
+eval "$(thefuck --alias)"
 eval "$(zoxide init zsh)"
 eval "$(mise activate zsh)"
 # Autocompletado nativo
