@@ -106,14 +106,14 @@
 
   // Temas
   "icon_theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "Catppuccin Mocha",
     "dark": "Catppuccin Mocha",
   },
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "One Light",
-    "dark": "Vague",
+    "dark": "poimandres blurry",
   },
 
   // IA
