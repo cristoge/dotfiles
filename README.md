@@ -2,7 +2,7 @@
 
 I’m trying out [Rex](https://www.superlogical.com/rex) on my MacBook and have set aside my Ghostty and Herdr setup for now. Rex is a native terminal with a built-in multiplexer that keeps sessions running when I close the app. It [became publicly available on December 3, 2026](https://www.superlogical.com/updates/rex-available-to-everyone).
 
-My setup includes zsh, Starship, Neovim, Zed, and a few AI tools. This repository also includes an install script for Fedora.
+My setup includes zsh, Starship, Neovim, Zed, and a few AI tools. See [SETUP.md](SETUP.md) for the full, OS-agnostic list of packages, fonts, and tools to install.
 
 Each tool's configuration directory is a [GNU Stow](https://www.gnu.org/software/stow/) package, so a single `stow <name>` from `~/dotfiles` links that tool's config into `$HOME`.
 
@@ -57,24 +57,16 @@ cd ~/dotfiles
 
 ### 2. Install the packages
 
-**macOS** (requires [Homebrew](https://brew.sh)):
+See [SETUP.md](SETUP.md) for the complete OS-agnostic checklist of CLI tools, fonts, zsh plugins, editors, and optional AI tools (meant to be installed with your system's package manager or handed to an AI agent on a new machine).
+
+**macOS quick start** (requires [Homebrew](https://brew.sh)):
 
 ```bash
-brew install git stow neovim starship zoxide fzf ripgrep fd lazygit eza mise fastfetch luarocks
-brew install --cask zed font-maple-mono claude-code
+brew install git stow neovim starship zoxide fzf ripgrep fd lazygit eza mise luarocks
+brew install --cask zed font-maple-mono font-geist-mono-nerd-font
 ```
 
 To try Rex on macOS, use the [official download](https://www.superlogical.com/rex/download).
-
-**Fedora**:
-
-```bash
-./script.sh
-```
-
-The script updates the system and installs the base CLI tools, Neovim, mise, lazygit, Ghostty, Starship, and Zed. It enables the `jdxcode/mise`, `dejan/lazygit`, and `scottames/ghostty` COPR repositories. Python tooling is managed through mise rather than pipx.
-
-On Fedora, install zsh, fastfetch, Maple Mono, and Claude Code separately if needed.
 
 ### 3. Link the configs
 
@@ -135,7 +127,7 @@ The optional `pi` Stow package configures [Pi](https://pi.dev/) with [Gentle AI]
 
 The configuration uses fullscreen mode, disables the package's startup banner, and includes its agent-status, tokens-per-second, and Gentle Shell extensions. Package themes are disabled with `themes: []`, leaving Pi's default `system` theme in use. Pi's built-in codemode extension is disabled.
 
-Pi is not installed by the package commands or Fedora script above. Install it separately using the [official instructions](https://pi.dev/) and make sure `npm` is on your `PATH`, then link its configuration:
+Pi is not installed by the base package commands above. Install it separately using the [official instructions](https://pi.dev/) and make sure `npm` is on your `PATH`, then link its configuration:
 
 ```bash
 stow pi
