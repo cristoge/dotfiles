@@ -12,26 +12,18 @@ source ~/.aliases.zsh
 # Load functions
 source ~/.functions.zsh
 
+# Local binaries & Pi
+export PATH="$HOME/.local/bin:$HOME/.pi/agent/bin:$PATH"
+
 # Prompt, starship, zoxide, mise
-eval "$(starship init zsh)"
-eval "$(thefuck --alias)"
-eval "$(zoxide init zsh)"
-eval "$(mise activate zsh)"
-# Autocompletado nativo
-autoload -U compinit
+command -v starship >/dev/null 2>&1 && eval "$(starship init zsh)"
+command -v thefuck >/dev/null 2>&1 && eval "$(thefuck --alias)"
+command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init zsh)"
+command -v mise >/dev/null 2>&1 && eval "$(mise activate zsh)"
+
+# Autocompletado nativo (con Docker CLI completions si existen)
+[ -d "$HOME/.docker/completions" ] && fpath=("$HOME/.docker/completions" $fpath)
+autoload -Uz compinit
 compinit
 
-# The following lines have been added by Docker Desktop to enable Docker CLI completions.
-fpath=(/Users/cristog/.docker/completions $fpath)
-autoload -Uz compinit
-(( ${+_comps[docker]} )) || compinit
-# End of Docker CLI completions
-#
 [ -f ~/.secrets ] && source ~/.secrets
-
-# Pi
-export PATH="/Users/cristog/.pi/agent/bin:$PATH"
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/cristog/.local/bin:$PATH"

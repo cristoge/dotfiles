@@ -12,7 +12,9 @@ function toutf() {
 	fi
 
 	local charset
-	charset=$(file -I "$file" | sed -n 's/.*charset=//p')
+	local file_flag="-i"
+	[[ "$OSTYPE" == darwin* ]] && file_flag="-I"
+	charset=$(file "$file_flag" "$file" | sed -n 's/.*charset=//p')
 
 	if [ "$charset" = "utf-8" ]; then
 		echo "$file ya está en UTF-8."

@@ -4,4 +4,4 @@ alias op="opencode"
 alias frun="fastapi dev main.py"
 alias act="source .venv/bin/activate"
 alias pyvenv="python3 -m venv .venv"
-alias sshagent= "eval $(ssh-agent)"
+alias sshagent='eval "$(ssh-agent)"'
