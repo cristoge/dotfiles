@@ -76,7 +76,7 @@
   "cursor_blink": true,
   "buffer_line_height": "comfortable",
   "buffer_font_family": "GeistMono Nerd Font",
-  "buffer_font_fallbacks": ["Apple Color Emoji"],
+  "buffer_font_fallbacks": ["Apple Color Emoji", "Noto Color Emoji"],
   "buffer_font_weight": 400.0,
   "buffer_font_size": 15.0,
   "format_on_save": "on",
@@ -95,18 +95,18 @@
   // Fuentes de la interfaz
   "ui_font_size": 15.0,
   "ui_font_family": "GeistMono Nerd Font",
-  "ui_font_fallbacks": ["Apple Color Emoji"],
+  "ui_font_fallbacks": ["Apple Color Emoji", "Noto Color Emoji"],
 
   // Terminal
   "terminal": {
     "font_size": 13.0,
     "font_family": "GeistMono Nerd Font",
-    "font_fallbacks": ["Apple Color Emoji"],
+    "font_fallbacks": ["Apple Color Emoji", "Noto Color Emoji"],
   },
 
   // Temas
   "icon_theme": {
-    "mode": "dark",
+    "mode": "light",
     "light": "Catppuccin Mocha",
     "dark": "Catppuccin Mocha",
   },

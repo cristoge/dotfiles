@@ -1,0 +1,41 @@
+{
+  "name": "Poimandres",
+  "base": "dark",
+  "light": false,
+  "paintScreen": false,
+  "cursor": "#e4f0fb",
+  "colors": {
+    "bg": "#1b1e28",
+    "fg": "#a6accd",
+    "accent": "#5de4c7",
+    "userFg": "#89ddff",
+    "agentFg": "#5de4c7",
+    "mutedFg": "#767c9d",
+    "dimFg": "#6c6f93",
+    "border": "#2a2e3f",
+    "errorFg": "#d0679d",
+    "warningFg": "#fffac2",
+    "linkFg": "#add7ff",
+    "hoverBg": "#252a38",
+    "searchBg": "#2a2e3f",
+    "addBg": "#23363b",
+    "addWordBg": "#2d5555",
+    "removeBg": "#342838",
+    "removeWordBg": "#4e3249"
+  },
+  "code": {
+    "keyword": "#d2a6ff",
+    "string": "#5de4c7",
+    "comment": "#6c6f93",
+    "number": "#fffac2",
+    "type": "#add7ff",
+    "function": "#89ddff",
+    "constant": "#d0679d",
+    "variable": "#e4f0fb",
+    "builtin": "#5de4c7",
+    "operator": "#89ddff",
+    "meta": "#fffac2",
+    "property": "#a6accd",
+    "tag": "#5de4c7"
+  }
+}
